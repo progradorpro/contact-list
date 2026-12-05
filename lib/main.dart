@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'contact.dart';
+import 'features/agregar_contacto.dart';
 import 'features/listar_contactos.dart';
 
 void main() {
@@ -20,7 +21,7 @@ void main() {
 
     switch (opcion) {
       case '1':
-        // TODO: Aprendiz 1 - Implementar lógica para agregar
+        agregarContacto(agenda);
         break;
       case '2':
         listarContactos(agenda);
