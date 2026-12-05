@@ -1,11 +1,9 @@
 import 'dart:io';
 
-// El Aprendiz 2 definirá los atributos de esta clase
-class Contacto{
-  String nombre;
-  String telefono;
-  Contacto(this.nombre, this.telefono);
-}
+import 'contact.dart';
+import 'features/agregar_contacto.dart';
+import 'features/gestion_contactos.dart';
+import 'features/listar_contactos.dart';
 
 void main() {
   List<Contacto> agenda = [];
@@ -24,16 +22,16 @@ void main() {
 
     switch (opcion) {
       case '1':
-        // TODO: Aprendiz 1 - Implementar lógica para agregar
+        agregarContacto(agenda);
         break;
       case '2':
-        // TODO: Aprendiz 2 - Implementar lógica para listar
+        listarContactos(agenda);
         break;
       case '3':
-        // TODO: Aprendiz 3 - Implementar lógica para buscar
+        buscarContacto(agenda);
         break;
       case '4':
-        // TODO: Aprendiz 3 - Implementar lógica para eliminar
+        eliminarContacto(agenda);
         break;
       case '5':
         print('Saliendo de la agenda...');
