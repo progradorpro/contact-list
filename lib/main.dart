@@ -1,11 +1,6 @@
 import 'dart:io';
 
-// El Aprendiz 2 definirá los atributos de esta clase
-class Contacto{
-  String nombre;
-  String telefono;
-  Contacto(this.nombre, this.telefono);
-}
+import 'contact.dart';
 
 void main() {
   List<Contacto> agenda = [];
