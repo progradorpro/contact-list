@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'contact.dart';
 import 'features/agregar_contacto.dart';
+import 'features/gestion_contactos.dart';
 import 'features/listar_contactos.dart';
 
 void main() {
@@ -27,10 +28,10 @@ void main() {
         listarContactos(agenda);
         break;
       case '3':
-        // TODO: Aprendiz 3 - Implementar lógica para buscar
+        buscarContacto(agenda);
         break;
       case '4':
-        // TODO: Aprendiz 3 - Implementar lógica para eliminar
+        eliminarContacto(agenda);
         break;
       case '5':
         print('Saliendo de la agenda...');
